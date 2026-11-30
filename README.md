@@ -1,16 +1,24 @@
-## Hi there 👋
+### 👋 Hi there, I'm Paolo (`@kookykat-dev`)
 
-<!--
-**kookykat-dev/kookykat-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full-Stack Developer & Designer** based in Italy.
 
-Here are some ideas to get you started:
+I design and build real and digital products, bringing years of experience in product design into software development.  
+Driven by curiosity, I constantly train my mind to explore new technologies, understand how systems work from the inside out, and turn ideas into working code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack
+
+![PHP](https://shields.io)
+![Laravel](https://shields.io)
+![Java](https://shields.io)
+![Spring Boot](https://shields.io)
+![MySQL](https://shields.io)
+![JavaScript](https://shields.io)
+
+#### ⚡ Fun Fact
+- I love nature and always try to draw inspiration from it.
+- I'm fascinated by the origins of things, understanding how they come into being and how they work.
+- I am curious about disassembling things, analyzing them, and rebuilding them.
+- Hobbies:
+  - Experimentation and jaunting
+  - Creativity & technology
+  - Building projects & solutions
